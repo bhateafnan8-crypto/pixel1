@@ -59,24 +59,24 @@ const TOOLS = [
     label: "Text",
     icon: Text,
   },
-  {
-    id: "background",
-    label: "AI Background",
-    icon: Palette,
-    proOnly: true,
-  },
-  {
-    id: "ai_extender",
-    label: "AI Image Extender",
-    icon: Maximize2,
-    proOnly: true,
-  },
-  {
-    id: "ai_edit",
-    label: "AI Editing",
-    icon: Eye,
-    proOnly: true,
-  },
+  // {
+  //   id: "background",
+  //   label: "AI Background",
+  //   icon: Palette,
+  //   proOnly: true,
+  // },
+  // {
+  //   id: "ai_extender",
+  //   label: "AI Image Extender",
+  //   icon: Maximize2,
+  //   proOnly: true,
+  // },
+  // {
+  //   id: "ai_edit",
+  //   label: "AI Editing",
+  //   icon: Eye,
+  //   proOnly: true,
+  // },
 ];
 
 const EXPORT_FORMATS = [

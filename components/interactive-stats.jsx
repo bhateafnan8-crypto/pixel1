@@ -27,10 +27,10 @@ const AnimatedCounter = ({ target, suffix = "", duration = 2000 }) => {
 
 const InteractiveStats = () => {
   const stats = [
-    { label: "Images Processed", value: 10000, suffix: "+" },
-    { label: "Active Users", value: 500, suffix: "+" },
-    { label: "AI Transformations", value: 45000, suffix: "+" },
-    { label: "User Satisfaction", value: 98, suffix: "%" },
+    { label: "Images Processed", value: 100, suffix: "+" },
+    { label: "Predefined Aspect Ratios", value: 6, suffix: "+" },
+  { label: "Export Quality Options", value: 3, suffix: "+" },
+  { label: "Responsive & Optimized", value: 100, suffix: "%" },
   ];
 
   return (
